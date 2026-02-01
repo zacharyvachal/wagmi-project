@@ -1,0 +1,41 @@
+{
+  "name": "wagmi-project",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@polymarket/builder-relayer-client": "^0.0.8",
+    "@polymarket/builder-signing-sdk": "^0.0.8",
+    "@relayprotocol/relay-kit-hooks": "^3.0.4",
+    "@relayprotocol/relay-kit-ui": "^7.0.10",
+    "@relayprotocol/relay-sdk": "^5.0.2",
+    "@relayprotocol/relay-svm-wallet-adapter": "^16.0.2",
+    "@solana/web3.js": "^1.98.4",
+    "@tanstack/react-query": "latest",
+    "@types/bs58": "^4.0.4",
+    "bs58": "^6.0.0",
+    "buffer": "^6.0.3",
+    "crypto-browserify": "^3.12.1",
+    "process": "^0.11.10",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "^7.13.0",
+    "readable-stream": "^4.5.2",
+    "stream-browserify": "^3.0.0",
+    "viem": "^2.45.0",
+    "wagmi": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "@wagmi/cli": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "vite-plugin-node-polyfills": "^0.22.0"
+  }
+}
